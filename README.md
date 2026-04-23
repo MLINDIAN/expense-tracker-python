@@ -1,17 +1,16 @@
-# Expense Tracker (Python)
+# Advanced Expense Tracker (Python)
 
-## 📌 Project Overview
-This is a simple Python-based expense tracker that allows users to:
-- Add expenses
-- Calculate total spending
+## Features
+- Add categorized expenses
+- Save data to CSV
+- View summary statistics
+- Visualize spending with graphs
 
-## 🛠️ Technologies Used
+## Tech Stack
 - Python
+- Pandas
+- Matplotlib
 
-## 🚀 How to Run
-1. Download the file
-2. Run using Python:
-   python expense_tracker.py
-
-## 📊 Output
-Displays total expenses entered by user
+## Output
+- Category-wise spending
+- Total expense tracking
